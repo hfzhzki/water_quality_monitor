@@ -1,0 +1,23 @@
+# === KREDENSIAL — JANGAN PERNAH DI-PUSH ===
+secrets.h
+
+# Arduino / build
+build/
+*.elf
+*.bin
+*.hex
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.bak
+
+# KiCad (file sementara)
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+*~
+_autosave-*
